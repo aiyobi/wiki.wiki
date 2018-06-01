@@ -8,7 +8,7 @@ This document assumes the email to be setup here is `info@jump.video`
 NOTE: If step (2) fails, contact `support@jump.video` to get you setup
 
 
-## Step2: Setup sending email with this email ID
+## Step2: Setup for sending emails
 
 #### 1) Open Gmail
 #### 2) Go to Settings -> Accounts
@@ -35,9 +35,23 @@ Enter details:
 
 Once done, press "Add Account"
 
-#### 6) 
+#### 6) Enter veficiation code received in email
 <img src="https://s3-us-west-1.amazonaws.com/jumpsupport/webassets/email_setup4.png" alt="IMAGE" width=400px/>
+
 Add the verification details you got over email to complete the setup.
 
 
-## Step3: Composing email as previously added email
+## Step3: Sending mail as configured emailID
+
+#### 1) Go to compose email
+
+#### 2) By default, your gmail ID would be selected.
+<img src="https://s3-us-west-1.amazonaws.com/jumpsupport/webassets/email_setup5.png" alt="IMAGE" width=400px/>
+
+#### 3) Click the dropdown in From Window, and select your intended from address
+<img src="https://s3-us-west-1.amazonaws.com/jumpsupport/webassets/email_setup6.png" alt="IMAGE" width=400px/>
+
+#### 4) And you're setup to send email with desired email address
+<img src="https://s3-us-west-1.amazonaws.com/jumpsupport/webassets/email_setup7.png" alt="IMAGE" width=400px/>
+
+
